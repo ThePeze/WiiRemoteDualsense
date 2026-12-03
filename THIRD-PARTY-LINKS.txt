@@ -1,0 +1,6 @@
+WiimoteLib: https://github.com/BrianPeek/WiimoteLib
+WiimoteLib NuGet: https://www.nuget.org/packages/WiimoteLib/1.7.0
+ViGEmBus releases: https://github.com/nefarius/ViGEmBus/releases
+ViGEmClient SDK: https://github.com/nefarius/ViGEmClient
+ViGEmClient NuGet: https://www.nuget.org/packages/Nefarius.ViGEm.Client/1.21.256
+Sony PS Remote Play instructions: https://www.playstation.com/en-gb/support/games/playstation-remote-play-on-pc-and-mac/

@@ -1,0 +1,13 @@
+Wii Remote Play Pad — build fix
+Date: 2026-11-21
+
+The updated MainForm.cs fixes the first archive's compile errors:
+
+1. WinForms coordinate points are now explicitly System.Drawing.Point (DrawingPoint alias), avoiding ambiguity with WiimoteLib.Point.
+2. Nunchuk analogue stick input is read from Joystick.X/Y (with RawJoystick/calibration fallback), rather than missing NunchukState.X/Y members.
+3. IR tracking reads IRSensors[].Found and IRSensors[].Position (and calculates the midpoint), rather than missing Found1/Found2/MidX/MidY members.
+4. Accelerometer data is read from AccelState.Values.X/Y/Z (with reflective compatibility fallbacks), rather than missing AccelState.X/Y/Z members.
+
+Install/update: extract this archive to a new directory, or overwrite the old project folder, then double-click Start-Install.cmd. No package version change is needed.
+
+Build status: source has been corrected against the documented WiimoteLib 1.7 data layout. A Windows .NET build and physical Wii Remote test could not be run in this environment.
